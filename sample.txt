@@ -1,0 +1,7 @@
+Project kickoff notes - 2026-12-01
+Team lead: maria.lopez@example.com
+Backend owner: dev.team@example.org
+
+The backend parser should read each file and extract the key data.
+Parser output goes to the dashboard. Dashboard review is on 12/15/2026.
+Next parser milestone: 2027-01-10.
